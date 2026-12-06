@@ -15,8 +15,13 @@ $variants = @{
 }
 
 foreach ($version in $Versions) {
-    $variant = if ($variants.ContainsKey("$version")) { $variants["$version"] } else { "trixie" }
-    $tag = "pterodactyl-node:$version"
+    $variant = if ($variants.ContainsKey("$version")) {
+        $variants["$version"]
+    } else {
+        "trixie"
+    }
+
+    $tag = "ghcr.io/consolex1/pterodactyl-egg-nodejs:$version"
 
     Write-Host ""
     Write-Host "========================================"
@@ -40,4 +45,14 @@ foreach ($version in $Versions) {
     if ($LASTEXITCODE -ne 0) {
         throw "Runtime test failed for Node.js $version"
     }
+
+    Write-Host "Pushing $tag..."
+
+    docker push $tag
+
+    if ($LASTEXITCODE -ne 0) {
+        throw "Push failed for Node.js $version"
+    }
+
+    Write-Host "Successfully pushed $tag"
 }
