@@ -10,13 +10,14 @@
     "description": "Universal Node.js egg optimized for fast installation. Supports npm, pnpm and Yarn with automatic package manager detection and lockfile-aware installs.",
     "features": [],
     "docker_images": {
-        "Node.js 26 (LTS)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:26",
-        "Node.js 24 (LTS)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:24",
-        "Node.js 22 (LTS)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:22",
-        "Node.js 20": "ghcr.io/consolex1/pterodactyl-egg-nodejs:20",
-        "Node.js 18": "ghcr.io/consolex1/pterodactyl-egg-nodejs:18",
-        "Node.js 16": "ghcr.io/consolex1/pterodactyl-egg-nodejs:16",
-        "Node.js 14": "ghcr.io/consolex1/pterodactyl-egg-nodejs:14"
+        "Node.js 26 (ACTIVE LTS)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:26",
+        "Node.js 27 (ALPHA LTS)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:27",
+        "Node.js 24 (MAINTENANCE LTS)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:24",
+        "Node.js 22 (MAINTENANCE LTS)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:22",
+        "Node.js 20 (END-OF-LIFE)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:20",
+        "Node.js 18 (END-OF-LIFE)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:18",
+        "Node.js 16 (END-OF-LIFE)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:16",
+        "Node.js 14 (END-OF-LIFE)": "ghcr.io/consolex1/pterodactyl-egg-nodejs:14"
     },
     "file_denylist": [],
     "startup": "{{STARTUP_CMD}} && {{SECOND_CMD}}",

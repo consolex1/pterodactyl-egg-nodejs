@@ -1,5 +1,5 @@
 param(
-    [int[]]$Versions = @(14, 16, 18, 20, 22, 24, 26)
+    [int[]]$Versions = @(14, 16, 18, 20, 22, 24, 26, 27)
 )
 
 $ErrorActionPreference = "Stop"
@@ -12,6 +12,7 @@ $variants = @{
     "22" = "trixie"
     "24" = "trixie"
     "26" = "trixie"
+    "27" = "trixie"
 }
 
 foreach ($version in $Versions) {
