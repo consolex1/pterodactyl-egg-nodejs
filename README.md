@@ -57,7 +57,7 @@ Whether you manage your own Pterodactyl infrastructure or use <a href="https://c
 ## ✨ Features
 
 - **Universal Node.js Support** – Run different types of Node.js applications.
-- **Multiple Node.js Versions** – Choose between Node.js 14, 16, 18, 20, 22, 24 and 26.
+- **Multiple Node.js Versions** – Choose between Node.js 14, 16, 18, 20, 22, 24, 26 and 27.
 - **Automatic Package Manager Detection** – Automatically detects npm, pnpm or Yarn.
 - **Lockfile Support** – Uses the appropriate installation method depending on your lockfile.
 - **Corepack Integration** – Supports specific pnpm and Yarn versions through `package.json`.
@@ -73,6 +73,7 @@ All Docker images are publicly available through GitHub Container Registry (GHCR
 
 | Node.js Version | Docker Image |
 | --- | --- |
+| Node.js 27 | `ghcr.io/consolex1/pterodactyl-egg-nodejs:27` |
 | Node.js 26 | `ghcr.io/consolex1/pterodactyl-egg-nodejs:26` |
 | Node.js 24 | `ghcr.io/consolex1/pterodactyl-egg-nodejs:24` |
 | Node.js 22 | `ghcr.io/consolex1/pterodactyl-egg-nodejs:22` |
